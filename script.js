@@ -1,3 +1,7 @@
+function closeSaleBanner() {
+    document.getElementById("saleBanner").style.display = "none";
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Select the main elements
     const sortButton = document.getElementById('sort-by');

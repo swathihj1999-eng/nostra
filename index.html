@@ -18,6 +18,9 @@
 <body>
     <!--Navbar-->
     <div class="navbar">
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
         <div class="navbar__s1">
             <h1 class="navbar__s1__title">Nostra</h1>
         </div>
@@ -48,9 +51,9 @@
             <h1>BIG BOLD SALE LIVE NOW</h1>
             <p>Min.45% off*</p>
         </div>
-        <div class="sale-image__s3">
+        <div class="sale-image__s3" id="saleBanner">
             <h1>Sign Up and get 20% offer for your first order</h1>
-            <button>X</button>
+           <button>  <span class="close-btn" onclick="closeSaleBanner()">✖</span></button> 
         </div>
     </div>
     <div class="brand__container">
@@ -189,12 +192,13 @@
             </div>
             <div class="footer__s2"> <img src="images/footerimage6.png">
             </div>
-            
+
 
         </div>
 
         <h4>@ 2023 Nostra.com</h4>
     </div>
+    <script src="script.js"></script>
 </body>
 
 </html>
