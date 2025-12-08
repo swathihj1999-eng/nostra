@@ -74,113 +74,7 @@ background-color: #FFFFFA;
 .navbar__s4 {
     display: none;
 }
-@media(max-width: 768px){
-  
-.menu-icon{
-    display: block;
-  }
-  .navbar {
-        flex-direction: column;
-        align-items: flex-start;
-    }
 
-    .navbar__s2 {
-        width: 100%;
-        margin-top: 10px;
-        display: flex;
-        justify-content: center;
-    }
-
-    .navbar__s2 input {
-        width: 90%;
-        padding: 8px 10px;
-        font-size: 14px;
-        border-radius: 6px;
-        border: 1px solid #ccc;
-    }
-    .navbar__s3{
-    position: absolute;
-    top: 60px;
-    right: 0;
-    background: black;
-    flex-direction: column;
-    width: 100%;
-    text-align: center;
-    gap: 15px;
-    padding: 20px 0;
-    display: none;
-  }
-
-     .navbar_s3 a {
-        padding: 10px 15px;
-        display: block;
-    }
-    .sale-image img {
-        width: 100%;
-        height: auto;
-        object-fit: cover;
-    }
-
-    .sale-image__s1 {
-        width: 80%;
-        left: 10%;
-        bottom: 20%;
-        font-size: 18px;
-        text-align: center;
-    }
-
-    .sale-image__s1 button {
-        width: 80px;
-        height: 40px;
-        font-size: 14px;
-    }
-
-    .sale-image__s2 {
-        width: 80%;
-        left: 10%;
-        bottom: 8%;
-        font-size: 14px;
-        text-align: center;
-    }
-
-    .sale-image__s3 {
-        right: 5px;
-        top: 5px;
-        transform: scale(0.8); /* make x-button smaller */
-    }
-.footer {
-        text-align: center;
-        padding: 20px 10px;
-    }
-
-    .footer h1 {
-        font-size: 20px;
-    }
-
-    .footer p {
-        font-size: 14px;
-    }
-
-    .footer__s2 {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;  /* allows wrapping */
-        gap: 10px;
-        margin-top: 10px;
-    }
-
-    .footer__s2 img {
-        width: 60px;      /* reduce image width */
-        height: auto;
-    }
-
-    .footer h4 {
-        font-size: 12px;
-        margin-top: 15px;
-    }
-
-
-}
 
 .sale-image {
     position: relative;
@@ -650,4 +544,111 @@ gap: 20px;
 .footer__s2 img{
     width: 100px;
     
+}
+@media(max-width: 768px){
+  
+.menu-icon{
+    display: block;
+  }
+  .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar__s2 {
+        width: 100%;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .navbar__s2 input {
+        width: 90%;
+        padding: 8px 10px;
+        font-size: 14px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+    }
+    .navbar__s3{
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: black;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 15px;
+    padding: 20px 0;
+    display: none;
+  }
+
+     .navbar_s3 a {
+        padding: 10px 15px;
+        display: block;
+    }
+    .sale-image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .sale-image__s1 {
+        width: 80%;
+        left: 10%;
+        bottom: 20%;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .sale-image__s1 button {
+        width: 80px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .sale-image__s2 {
+        width: 80%;
+        left: 10%;
+        bottom: 8%;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .sale-image__s3 {
+        right: 5px;
+        top: 5px;
+        transform: scale(0.8); /* make x-button smaller */
+    }
+.footer {
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    .footer h1 {
+        font-size: 20px;
+    }
+
+    .footer p {
+        font-size: 14px;
+    }
+
+    .footer__s2 {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;  /* allows wrapping */
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .footer__s2 img {
+        width: 60px;      /* reduce image width */
+        height: auto;
+    }
+
+    .footer h4 {
+        font-size: 12px;
+        margin-top: 15px;
+    }
+
+
 }
